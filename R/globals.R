@@ -1,0 +1,20 @@
+utils::globalVariables(c(
+  "alt", "altitude", "championship_points",
+  "championship_position", "circuitId",
+  "circuit_length", "circuit_name", "circuit_type",
+  "constructorId", "constructor_name",
+  "constructor_nationality", "corner_density",
+  "country", "date_of_birth", "dob", "driverId",
+  "driver_name", "driver_nationality",
+  "fastestLapSpeed", "fastestLapTime",
+  "fastest_lap_time", "finishing_position",
+  "forename", "grid", "lap", "lap_position",
+  "lap_time_seconds", "laps", "location",
+  "milliseconds", "name", "nationality",
+  "number_of_corners", "points", "position",
+  "positionOrder", "positionText", "position_order",
+  "position_text", "q1", "q2", "q3",
+  "qualifying_position", "raceId", "race_name",
+  "starting_position", "statusId", "surname",
+  "wins", "year"
+))
