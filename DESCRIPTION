@@ -1,11 +1,30 @@
 Package: formulr
-Title: What the Package Does (One Line, Title Case)
-Version: 0.0.0.9000
-Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+Title: The Latest Formula 1 Analytics
+Version: 0.1.0
+Authors@R:c( 
+    person("Ayesha", "Butt", , "Ayesha.Butt@mumail.ie", role = c("aut", "cre")),
+    person("Ciarabel", "Hogan", , "Ciarabel.Hogan@mumail.ie", role = c("aut")),
+    person("Julia", "Jurek", , "Julia.Jurek@mumail.ie", role = c("aut"))
+    )
+Description: Provides a collection of analytical tools exploring the latest Formula 1 data downloadd from James
+    Trotman's Kaggle page. This package provides an up to date analysis on driver performance through logistic 
+    methods, summary statistics, and showcases findings with interactive plotting. A cleaned subset of the data was
+    used highlighting recent trends from 2020 - present. This package aims to explore real F1 data to scope out 
+    underlying trends on a dynamic dataset.
+License: GPL (>=3)
 Config/roxygen2/version: 8.1.2
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
+URL: https://github.com/juliaju293/ST403-project.git
+Depends: 
+    R (>= 4.5.0)
+Imports:
+    dplyr, 
+    ggplot2,
+    readr,
+    tidyr
+Suggests:
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+LazyData: True
